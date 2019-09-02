@@ -14,3 +14,12 @@
 [ ] 1st person view ( would be fun to try)
 
 [ ] X-box controllers
+
+##Brainstorm:
+
+Introduce some puzzle elements to the levels... Maybe destroy a nerve cluster to open a valve to gain access to other parts of the cell etc.
+
+Have some collectables and power-ups.  Fire-rate increase, fire-power increase, speed+, Inertial Dampeners, Headlights (point-light shadows would be SWEET!) etc.
+
+Power-ups can lead to bullet-hell
+
