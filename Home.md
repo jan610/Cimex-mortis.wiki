@@ -1,11 +1,5 @@
 #  CIMEX MORTIS
 
-## Questions:
-
-What game genre?
-
-Download or web game?
-
 ## Code structure
 
 ```
