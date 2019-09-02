@@ -23,3 +23,4 @@ Have some collectables and power-ups.  Fire-rate increase, fire-power increase, 
 
 Power-ups can lead to bullet-hell
 
+ just enjoy the atmosphere adventure/puzzle
