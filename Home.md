@@ -11,7 +11,7 @@
  [  ] Get started
 
 ### Various general features and fixes:
-[ ] green light under bot kasper: "forgot this one"
+[ ] green light under bot
 
 [ ] 1st person view ( would be fun to try)
 
@@ -34,6 +34,7 @@ game-init.agc
 game-title.agc
 game-menu.agc
 game-debug.agc
+object-bullets.agc
 player-movement.agc
 player-attack.agc
 player-death.agc
