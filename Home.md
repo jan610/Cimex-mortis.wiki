@@ -17,6 +17,8 @@
 
 ## Brainstorm:
 
+Slow-paced and tactical
+
 Introduce some puzzle elements to the levels... Maybe destroy a nerve cluster to open a valve to gain access to other parts of the cell etc.
 
 Have some collectables and power-ups.  Fire-rate increase, fire-power increase, speed+, Inertial Dampeners, Headlights (point-light shadows would be SWEET!) etc.
