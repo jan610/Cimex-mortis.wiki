@@ -1,5 +1,3 @@
-# BRAINSTORM
-
 ## Questions:
 
 What game genre?
