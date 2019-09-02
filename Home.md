@@ -19,7 +19,9 @@
 
 [ ] More sluggish and flowy underwater motion. Perhaps particles reacts to it.
 
-## Brainstorm:
+## Questions:
+
+What game genre?
 
 Download or web game?
 
