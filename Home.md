@@ -6,6 +6,8 @@
 
  [  ] Decide on a future path for the game
 
+[ ] Clean up the code
+
  [  ] Get started
 
 ### Various general features and fixes:
