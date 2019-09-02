@@ -15,7 +15,7 @@
 
 [ ] X-box controllers
 
-##Brainstorm:
+## Brainstorm:
 
 Introduce some puzzle elements to the levels... Maybe destroy a nerve cluster to open a valve to gain access to other parts of the cell etc.
 
