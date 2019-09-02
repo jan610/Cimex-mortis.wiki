@@ -1,5 +1,3 @@
-# TODO
-
  ### Roadmap:
  [v] Have something playable within jam deadline
 
