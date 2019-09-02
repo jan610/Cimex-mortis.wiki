@@ -9,11 +9,13 @@
  [  ] Get started
 
 ### Various general features and fixes:
-[ ] green light under bot (I (kasper) forgot this one)
+[ ] green light under bot kasper: "forgot this one"
 
 [ ] 1st person view ( would be fun to try)
 
 [ ] X-box controllers
+
+[ ] More sluggish and flowy underwater motion. Perhaps particles reacts to it.
 
 ## Brainstorm:
 
